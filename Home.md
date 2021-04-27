@@ -13,6 +13,8 @@ This app will consist of a single screen with a graph/chart in the center with c
 This project will be implemented with the following technology:
 
 `JavaScript`
+`D3.js`
+
 ## Implementation Timeline
 **Day 1:**
 
