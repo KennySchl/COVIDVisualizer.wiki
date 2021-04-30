@@ -30,7 +30,7 @@ This project will be implemented with the following technology:
 **Day 3:**
 
 * Add filters to data to include the different sliced data
-* Be able to change time ranges for the chart
+* Fix all console errors, make sure it runs properly
 
 **Day 4:**
 
